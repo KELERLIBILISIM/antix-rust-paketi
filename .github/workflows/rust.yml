@@ -1,0 +1,30 @@
+name: Rust Workspace CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Sistem Bağımlılıklarını Kur
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y libxcb-render0-dev libxcb-shape0-dev libxcb-xfixes0-dev libxkbcommon-dev libssl-dev libx11-dev libxi-dev libgl1-mesa-dev libasound2-dev python3-dev
+
+    - name: Rust Araç Zincirini Hazırla
+      uses: dtolnay/rust-toolchain@stable
+
+    - name: Tüm Modülleri Derle
+      run: cargo build --workspace --verbose
+
+    - name: Testleri Çalıştır
+      run: cargo test --workspace --verbose
