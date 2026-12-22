@@ -1,0 +1,10 @@
+name: Rust CI
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y libxcb-render0-dev libxcb-shape0-dev libxcb-xfixes0-dev libxkbcommon-dev libssl-dev libx11-dev libxi-dev libgl1-mesa-dev libasound2-dev python3-dev
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo test --workspace
