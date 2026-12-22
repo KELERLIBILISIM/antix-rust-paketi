@@ -1,0 +1,8 @@
+[package]
+name = "ag_servisi"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ortak_veri = { path = "../ortak_veri" }
+sysinfo = "0.33"

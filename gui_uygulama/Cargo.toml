@@ -1,0 +1,8 @@
+[package]
+name = "gui_uygulama"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ortak_veri = { path = "../ortak_veri" }
+eframe = "0.30"

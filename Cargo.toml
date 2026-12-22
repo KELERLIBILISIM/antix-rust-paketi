@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = [
+    "ortak_veri",
+    "cli_araci",
+    "gui_uygulama",
+    "ag_servisi",
+    "ag_araci",
+    "kasa_araci",
+    "oyun_2d",
+    "rust_hizlandirici",
+]

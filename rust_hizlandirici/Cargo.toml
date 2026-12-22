@@ -1,0 +1,11 @@
+[package]
+name = "rust_hizlandirici"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "rust_hizlandirici"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.23", features = ["extension-module"] }
