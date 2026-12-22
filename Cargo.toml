@@ -9,4 +9,6 @@ members = [
     "kasa_araci",
     "oyun_2d",
     "rust_hizlandirici",
+    "gomulu_firmware",
+    "tui_arama",
 ]
